@@ -18,7 +18,8 @@
 - [x] เพิ่มรีวิว ✍️  
 - [x] Validation ข้อมูลก่อนบันทึก ✅  
 - [x] อัพเดท rating และจำนวนรีวิวอัตโนมัติ 📊  
-- [x] Responsive design 📱💻 
+- [x] Responsive design 📱💻
+- [x] ธีมสว่าง/มืด (Light/Dark Mode: 🌙 / ☀️)
 
 ## 📡 API Endpoints
 | Method | Endpoint | Description |
