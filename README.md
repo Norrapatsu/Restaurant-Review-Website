@@ -1,4 +1,4 @@
-# 🍜 Restaurant Review Website
+# 🍜 Restaurant Review Website by Norrapat 
 
 ## 📖 รายละเอียดโปรเจค
 โปรเจคนี้เป็นเว็บแอปสำหรับค้นหาและรีวิวร้านอาหารโปรดของคุณ  
@@ -60,6 +60,5 @@ npm run dev
 ![Theme](screenshots/Dark-mode.png)
 
 ## 👤 ผู้พัฒนา
-- ชื่อ นาย สิทธินนท์ ยงยุทธวิชัย
-- รหัสนักศึกษา 66543206045-7
-- Email sittinon_yo66@live.rmutl.ac.th
+- ชื่อ นาย นรภัทร สุภา
+- รหัสนักศึกษา 66543206042-4
